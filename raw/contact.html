@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ติดต่อสอบถาม</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header><h1>ติดต่อสอบถาม</h1></header>
+
+<nav>
+  <a href="index.html">หน้าหลัก</a>
+  <a href="schedule.html">กำหนดการ</a>
+  <a href="registration.html">ลงทะเบียน</a>
+  <a href="payment.html">แจ้งชำระเงิน</a>
+  <a href="contact.html">ติดต่อ</a>
+</nav>
+
+<main>
+  <div class="contact-box">
+    <p><strong>ผู้ประสานงาน:</strong> อาจารย์ไผ่</p>
+    <p><strong>โทร:</strong> 081-234-5678</p>
+    <p><strong>อีเมล:</strong> pai.education@example.com</p>
+    <p id="current-time"></p>
+  </div>
+</main>
+
+<script>
+  document.getElementById("current-time").textContent =
+    "เวลาปัจจุบัน: " + new Date().toLocaleString();
+</script>
+
+<footer><p>© 2025 ITEC3378</p></footer>
+
+</body>
+</html>

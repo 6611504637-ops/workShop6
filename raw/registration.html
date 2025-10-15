@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ลงทะเบียนอบรม</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header><h1>ลงทะเบียนอบรม</h1></header>
+
+<nav>
+  <a href="index.html">หน้าหลัก</a>
+  <a href="schedule.html">กำหนดการ</a>
+  <a href="registration.html">ลงทะเบียน</a>
+  <a href="payment.html">แจ้งชำระเงิน</a>
+  <a href="contact.html">ติดต่อ</a>
+</nav>
+
+<main>
+  <form>
+    <label>ชื่อ-นามสกุล*</label>
+    <input type="text" required>
+
+    <label>อีเมล*</label>
+    <input type="email" required>
+
+    <label>เบอร์โทรศัพท์*</label>
+    <input type="tel" required>
+
+    <label>สถานะ/สังกัด*</label>
+    <select required>
+      <option value="">-- เลือก --</option>
+      <option>ครู/อาจารย์</option>
+      <option>บุคลากรทางการศึกษา</option>
+      <option>นักศึกษา</option>
+    </select>
+
+    <label>ความคาดหวังจากการอบรม</label>
+    <textarea rows="4"></textarea>
+
+    <button type="submit">ลงทะเบียน</button>
+  </form>
+</main>
+
+<footer><p>© 2025 ITEC3378</p></footer>
+
+</body>
+</html>

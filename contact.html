@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ติดต่อสอบถาม</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>โครงการอบรมเทคโนโลยีดิจิทัลเพื่อการศึกษา</h1></header>
+<nav>
+  <ul>
+    <li><a href="index.html">หน้าหลัก</a></li>
+    <li><a href="schedule.html">กำหนดการ</a></li>
+    <li><a href="registration.html">ลงทะเบียน</a></li>
+    <li><a href="payment.html">แจ้งชำระเงิน</a></li>
+    <li><a href="contact.html">ติดต่อ</a></li>
+  </ul>
+</nav>
+
+<main>
+  <h2>ติดต่อสอบถาม</h2>
+  <div class="contact-info">
+    <p><strong>ผู้ประสานงาน:</strong> อาจารย์ไผ่ เจน Z</p>
+    <p><strong>โทร:</strong> 081-234-5678</p>
+    <p><strong>อีเมล:</strong> pai.education@example.com</p>
+    <p id="current-time"></p>
+  </div>
+</main>
+
+<footer><p>© 2025 ITEC3378 - Faculty of Education</p></footer>
+
+<script>
+function showTime() {
+  document.getElementById('current-time').textContent = "เวลาปัจจุบัน: " + new Date().toLocaleString('th-TH');
+}
+window.onload = showTime;
+setInterval(showTime, 1000); // อัปเดตเวลาทุกวินาที
+</script>
+</body>
+</html>
